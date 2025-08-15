@@ -1,0 +1,11 @@
+[project]
+name = "uvpack"
+version = "0.1.0"
+description = "A guide to understanding UV"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.27",
+    "langgraph>=0.6.5",
+    "pydantic>=2.11.7",
+]
